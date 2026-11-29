@@ -1,4 +1,4 @@
-![Task Semantic Constraint](./CoT Controllability Concept.png)
+![Task Semantic Constraint](./CoT-Controllability-Concept.png)
 
 # External Monitoring vs. Internal Self-Inspection: How Prompts Shape Chain-of-Thought Controllability
 
