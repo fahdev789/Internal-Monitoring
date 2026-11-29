@@ -1,3 +1,5 @@
+![Task Semantic Constraint](./Task-Semantic-Constraint.png)
+
 # External Monitoring vs. Internal Self-Inspection: How Prompts Shape Chain-of-Thought Controllability
 
 In AI alignment and safety research, **Chain-of-Thought (CoT) controllability**—a reasoning model's ability to steer or suppress specific properties of its intermediate reasoning tokens—is closely tied to how easily human or automated **CoT monitors** can oversee model behavior. Research on reasoning models has examined how situational awareness cues (such as telling a model it is being monitored or evaluated) interact with reasoning length, post-training, and constraint adherence.
