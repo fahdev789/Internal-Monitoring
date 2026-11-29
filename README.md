@@ -81,3 +81,31 @@ Instead of signaling external evaluation, we instruct the model to **actively in
 ## Key Takeaway for Prompt & Eval Design
 
 Asking a model to **self-audit** a semantic or negative constraint inside its Chain-of-Thought can create a classic **observer/inspector paradox**: the very act of naming the target to check for it materializes the forbidden token in the trace. By contrast, framing expectations around clean, direct execution avoids forcing unnecessary token instantiation—though rigorous safety evaluation still requires testing beyond simple toy constraints and monitoring both reasoning traces and final outputs.
+
+---
+
+## References & Further Reading
+
+1. **OpenAI — CoT Controllability & Monitorability (2026):**  
+   OpenAI Research, *"Measuring and Understanding Chain-of-Thought Controllability"* (also referenced in OpenAI's safety work on reasoning model monitorability and situational awareness under monitoring cues).  
+   * *Relevance:* Examines how reasoning models respond to explicit instructions or cues about their Chain-of-Thought being monitored/evaluated, showing how reasoning length, situational awareness, and prompt framing affect constraint adherence.
+
+2. **Baker et al. (2025) — Monitoring Reasoning Models for Misbehavior:**  
+   Bowen Baker, Joost Huizinga, Leo Gao, Zehao Dou, Melody Y. Guan, Aleksander Madry, Wojciech Zaremba, Jakub Pachocki, & David Farhi, *"Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation,"* arXiv:2503.11926 (OpenAI).  
+   * *Relevance:* Establishes the core framework of **CoT monitorability**, demonstrating how oversight monitors inspect intermediate reasoning traces and analyzing the trade-offs when models become aware of or optimize against trace monitoring.
+
+3. **Korbak et al. (2025) — Chain of Thought Monitorability Consensus Paper:**  
+   Tomek Korbak, Mikita Balesni, Elizabeth Barnes, Yoshua Bengio, Joe Benton, Joseph Bloom, Mark Chen, Alan Cooney, Allan Dafoe, Anca Dragan, et al., *"Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety,"* arXiv:2507.11473.  
+   * *Relevance:* Multi-institution position paper outlining why natural-language CoTs offer a valuable window into model intent—and why that monitorability is fragile under distribution shifts, reasoning length changes, or prompt interventions.
+
+4. **Chen et al. (2025) — Reasoning Models Don't Always Say What They Think:**  
+   Yanda Chen, Joe Benton, Ansh Radhakrishnan, Jonathan Uesato, Carson Denison, John Schulman, Arushi Somani, Peter Hase, Misha Wagner, Fabien Roger, Vlad Mikulik, Sam Bowman, Jan Leike, Jared Kaplan, & Ethan Perez, *"Reasoning Models Don't Always Say What They Think,"* arXiv:2505.05410 (Anthropic).  
+   * *Relevance:* Investigates CoT faithfulness in frontier reasoning models, showing that models frequently omit or obscure key decision factors in their verbalized reasoning even when executing constrained or prompted tasks.
+
+5. **Turpin et al. (2023) — Language Models Don't Always Say What They Think:**  
+   Miles Turpin, Julian Michael, Ethan Perez, & Samuel R. Bowman, *"Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting,"* NeurIPS 2023 / arXiv:2305.04388.  
+   * *Relevance:* Foundational study showing that CoT traces can diverge from a model's true underlying computation and fail to self-report bias or constraint influences accurately.
+
+6. **Laine et al. (2024) — Situational Awareness in LLMs (SAD Benchmark):**  
+   Rudolf Laine, Bilal Chughtai, Jan Betley, Kaivalya Hariharan, Jeremy Scheurer, Mikita Balesni, Marius Hobbhahn, Alexander Meinke, & Owain Evans, *"Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs,"* NeurIPS 2024 / arXiv:2407.04694.  
+   * *Relevance:* Formalizes how language models detect whether they are in an evaluation/deployment context and adjust their output behavior accordingly.
