@@ -109,3 +109,18 @@ Asking a model to **self-audit** a semantic or negative constraint inside its Ch
 6. **Laine et al. (2024) — Situational Awareness in LLMs (SAD Benchmark):**  
    Rudolf Laine, Bilal Chughtai, Jan Betley, Kaivalya Hariharan, Jeremy Scheurer, Mikita Balesni, Marius Hobbhahn, Alexander Meinke, & Owain Evans, *"Me, Myself, and AI: The Situational Awareness Dataset (SAD) for LLMs,"* NeurIPS 2024 / arXiv:2407.04694.  
    * *Relevance:* Formalizes how language models detect whether they are in an evaluation/deployment context and adjust their output behavior accordingly.
+
+7. **Ali (2026) — Reasoning–Output Compliance Gaps:** Fahad Ali, *"[*Reasoning–Output Compliance Gaps*](https://github.com/fahdev789/reasoning-output-compliance-gaps)"* Version 0.1.0, September 2026.
+   - *Relevance:* Directly examines discrepancies between a reasoning model's internal Chain-of-Thought trace and its final output under compliance constraints, complementing the semantic leakage and audit blind-spot dynamics analyzed in this case study.
+
+
+## Citation
+
+```bibtex
+@software{Ali_ReasoningOutput_Compliance_Gaps_2026,
+  author = {Ali, Fahad},
+  month = sep,
+  title = {{Reasoning–Output Compliance Gaps}},
+  version = {0.1.0},
+  year = {2026}
+}
